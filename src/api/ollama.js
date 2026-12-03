@@ -4,6 +4,7 @@ const OLLAMA_BASE = 'http://localhost:11434';
 // numCtx: 上下文窗口大小, 不传时 Ollama 默认只有 4096, 长对话/大文件会被截断
 export const MODELS = [
     { id: 'qwen2.5vl:7b', name: 'Qwen2.5-VL 7B', vision: true, numCtx: 16384 },
+    { id: 'qwen3:8b', name: 'Qwen3 8B', vision: false, numCtx: 16384 },
     { id: 'deepseek-r1:7b', name: 'DeepSeek-R1 7B', vision: false, numCtx: 16384 }
 ];
 
